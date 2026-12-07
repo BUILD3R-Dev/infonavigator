@@ -7,7 +7,7 @@ export interface Printer extends Product {
 }
 
 const AMAZON = (q: string) => `https://www.amazon.com/s?k=${encodeURIComponent(q)}`;
-const V = '2026-11-23';
+const V = '2026-12-07';
 
 export const PRINTERS: Printer[] = [
   {
@@ -17,7 +17,7 @@ export const PRINTERS: Printer[] = [
     vertical: '3d-printers',
     tagline: 'X1C-level prints without the X1C price.',
     price: 449,
-    priceNote: 'standalone (Black Friday; list $549); $649 P2S Combo with AMS 2 Pro (list $749), sale ends Dec 1',
+    priceNote: 'standalone (Christmas sale; list $549); $649 P2S Combo with AMS 2 Pro (list $749), sale ends Jan 5, 2027',
     metaScore: 8.8,
     metaScoreSources: 10,
     pros: [
@@ -77,7 +77,7 @@ export const PRINTERS: Printer[] = [
     vertical: '3d-printers',
     tagline: 'The easiest way into the hobby — now in four colors.',
     price: 359,
-    priceNote: 'Combo with AMS Lite multicolor unit (Black Friday; list $399), sale ends Dec 1',
+    priceNote: 'Combo with AMS Lite multicolor unit (Christmas sale; list $399), sale ends Jan 5, 2027',
     metaScore: 9.0,
     metaScoreSources: 12,
     pros: [
@@ -137,7 +137,7 @@ export const PRINTERS: Printer[] = [
     vertical: '3d-printers',
     tagline: 'A heated chamber and 300³ volume at a mid-range price.',
     price: 749,
-    priceNote: 'Combo with CFS (Black Friday; list $1,099); $549 standalone (list $849), sale ends Nov 30',
+    priceNote: 'Combo with CFS (Christmas sale; list $1,099); $549 standalone (list $849), sale ends Jan 1, 2027',
     metaScore: 8.2,
     metaScoreSources: 8,
     pros: [
@@ -165,13 +165,13 @@ export const PRINTERS: Printer[] = [
       { label: 'Connectivity', value: 'Wi-Fi, Ethernet, USB' },
     ],
     verdict:
-      'The K2 Pro is the thinking buyer\u2019s flagship: a bigger build volume than Bambu\u2019s best, a genuinely heated chamber, and farm-grade construction — currently $749 on sale (Black Friday). But buy it for the printer, not the multicolor: CFS reliability complaints are too widespread to ignore. As a big, fast, enclosed single-color workhorse, it is superb.',
+      'The K2 Pro is the thinking buyer\u2019s flagship: a bigger build volume than Bambu\u2019s best, a genuinely heated chamber, and farm-grade construction — currently $749 on sale (Christmas sale). But buy it for the printer, not the multicolor: CFS reliability complaints are too widespread to ignore. As a big, fast, enclosed single-color workhorse, it is superb.',
     bestFor: ['Large prints', 'ABS/ASA/engineering filaments', 'Print farms'],
     notFor: ['Multicolor-first buyers (see CFS caveats)', 'Tinkerers wanting open Klipper', 'Small desks'],
     overview: [
       'Creality built the K2 Pro to answer Bambu, and on hardware it lands punches: 300³ mm of build volume, 600 mm/s motion, step-servo motors, and the standout feature — a 60 °C actively heated chamber, something essentially unheard of under $1,000. TechRadar praised its speed, build quality, and ease of use; 3DPrint.com\u2019s month-long test highlighted quiet operation and maintenance-friendly construction.',
       'The honest asterisk is the CFS multicolor system. Creality\u2019s own forum and long-term YouTube reviews document retraction failures and filament-path problems serious enough that some owners stopped using multicolor entirely. Purge waste is heavy, and the chamber heater — the headline feature — barely reaches temperature in some long-term tests.',
-      'So judge it as what it is: an excellent large-format enclosed CoreXY printer that happens to include a multicolor unit you may or may not trust. At the $749 Black Friday price (down from $1,099 list), the hardware alone justifies it for big prints and engineering filaments. Multicolor-first buyers should look at the Snapmaker U1\u2019s toolchanger or Bambu\u2019s more mature AMS instead.',
+      'So judge it as what it is: an excellent large-format enclosed CoreXY printer that happens to include a multicolor unit you may or may not trust. At the $749 Christmas sale price (down from $1,099 list), the hardware alone justifies it for big prints and engineering filaments. Multicolor-first buyers should look at the Snapmaker U1\u2019s toolchanger or Bambu\u2019s more mature AMS instead.',
     ],
     faqs: [
       {
@@ -256,8 +256,8 @@ export const PRINTERS: Printer[] = [
     maker: 'Elegoo',
     vertical: '3d-printers',
     tagline: 'Enclosed CoreXY speed for bed-slinger money.',
-    price: 289,
-    priceNote: 'Black Friday price (list $413), sale ends Dec 1',
+    price: 299,
+    priceNote: 'typical street price (Amazon $289.98, Nov 26); original model being replaced by the Carbon 2 — check availability',
     metaScore: 8.4,
     metaScoreSources: 9,
     pros: [
@@ -315,9 +315,9 @@ export const PRINTERS: Printer[] = [
     name: 'Elegoo Centauri Carbon 2 Combo',
     maker: 'Elegoo',
     vertical: '3d-printers',
-    tagline: 'Four colors, enclosed, quiet — for $369.',
-    price: 369,
-    priceNote: 'Combo with CANVAS multicolor (list $449); Black Friday $369, sale ends Dec 1',
+    tagline: 'Four colors, enclosed, quiet — for $375.',
+    price: 375,
+    priceNote: 'Combo with CANVAS multicolor (list $449); Christmas sale $375 at Elegoo US, ends Dec 25, 2026 — pre-order, ships Dec 20',
     metaScore: 7.8,
     metaScoreSources: 7,
     provisionalScore: true,
@@ -346,11 +346,11 @@ export const PRINTERS: Printer[] = [
       { label: 'Connectivity', value: 'Wi-Fi, LAN, USB' },
     ],
     verdict:
-      'The Carbon 2 Combo fixes the original\u2019s biggest gap — multicolor — while staying the cheapest enclosed four-color printer you can buy. At $369 it is a remarkable package. But the 3.8/5 buyer rating is a yellow flag: Bambu\u2019s multicolor refinement is a generation ahead. Score marked provisional while owner data accumulates.',
+      'The Carbon 2 Combo fixes the original\u2019s biggest gap — multicolor — while staying the cheapest enclosed four-color printer you can buy. At $375 it is a remarkable package. But the 3.8/5 buyer rating is a yellow flag: Bambu\u2019s multicolor refinement is a generation ahead. Score marked provisional while owner data accumulates.',
     bestFor: ['Budget multicolor', 'Quiet rooms', 'Engineering filaments on a budget'],
     notFor: ['Buyers wanting the most polished multicolor', 'Humid climates without dry storage', 'Plug-and-play purists'],
     overview: [
-      'Elegoo\u2019s answer to its own hit product is straightforward: take everything that made the Centauri Carbon the value king, and bolt on the one thing it lacked — multicolor. The Carbon 2 Combo integrates the CANVAS four-color system with RFID auto-detect, keeps the enclosed CoreXY design, and bumps the nozzle to 350 °C hardened steel for engineering filaments. At $449 list — currently $369 — it is the cheapest enclosed multicolor printer on the market.',
+      'Elegoo\u2019s answer to its own hit product is straightforward: take everything that made the Centauri Carbon the value king, and bolt on the one thing it lacked — multicolor. The Carbon 2 Combo integrates the CANVAS four-color system with RFID auto-detect, keeps the enclosed CoreXY design, and bumps the nozzle to 350 °C hardened steel for engineering filaments. At $449 list — currently $375 — it is the cheapest enclosed multicolor printer on the market.',
       'It is also notably quiet: ~45 dB claimed, which reviewers confirm is library-level for this category. GamesRadar found it beginner-friendly with reliable, detailed results, and the 5-inch touchscreen plus full-auto calibration keep setup approachable.',
       'The caution lights: buyer ratings sit at 3.8/5 versus 4.3/5 for Bambu\u2019s P1S Combo, with complaints about connectivity, fiddly initial assembly of the upper shield and filament hub, and AI detection false positives. Filament sits outside the enclosure, so humid-climate buyers need dry storage. It is tremendous value with rougher edges — we\u2019ve marked the score provisional until more owner data accumulates.',
     ],
@@ -438,7 +438,7 @@ export const PRINTERS: Printer[] = [
     vertical: '3d-printers',
     tagline: 'True toolchanging multicolor — with almost zero waste.',
     price: 699,
-    priceNote: 'Black Friday price (list $999), sale ends Nov 30',
+    priceNote: 'Christmas sale (list $999)',
     metaScore: 8.7,
     metaScoreSources: 8,
     pros: [
@@ -602,6 +602,6 @@ export const VS_PAIRS: VsPair[] = [
     title: 'Elegoo Centauri Carbon 2 vs Snapmaker U1',
     angle: 'The cheapest enclosed multicolor printer vs the toolchanging flagship — budget enclosure against new technology.',
     verdict:
-      'Buy the Carbon 2 Combo if $369 is the budget and you want enclosed, quiet, four-color printing today — it is about half the U1\u2019s price and handles engineering filaments at 350 °C. Buy the U1 if you print multicolor often enough that purge waste and print time matter: the toolchanger finishes multicolor up to 5× faster with near-zero waste. The Carbon 2\u2019s 3.8/5 buyer rating is the yellow flag; the U1\u2019s $149 enclosure and half-finished software are its own.',
+      'Buy the Carbon 2 Combo if $375 is the budget and you want enclosed, quiet, four-color printing today — it is about half the U1\u2019s price and handles engineering filaments at 350 °C. Buy the U1 if you print multicolor often enough that purge waste and print time matter: the toolchanger finishes multicolor up to 5× faster with near-zero waste. The Carbon 2\u2019s 3.8/5 buyer rating is the yellow flag; the U1\u2019s $149 enclosure and half-finished software are its own.',
   },
 ];
